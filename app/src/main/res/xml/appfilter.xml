@@ -19,6 +19,7 @@
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.DialtactsActivity}" drawable="phone"/>
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.RecentCallsListActivity}" drawable="phone"/>
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity}" drawable="phone"/>
+    <item component="ComponentInfo{com.hb.dialer.free/com.hb.dialer.ui.PhoneActivity}" drawable="phone"/>
     <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer}" drawable="messages"/>
     <item component="ComponentInfo{com.samsung.android.messaging/com.samsung.android.messaging.ui.ConversationListActivity}" drawable="messages"/>
     <item component="ComponentInfo{com.samsung.android.messaging/com.samsung.android.messaging.ui.ConversationList}" drawable="messages"/>
@@ -181,6 +182,7 @@
     <item component="ComponentInfo{com.chrome.beta/com.chrome.beta.com.google.android.apps.chrome.tests.TestLauncher}" drawable="chrome_beta"/>
     <item component="ComponentInfo{com.chrome.beta/com.chrome.beta.Main}" drawable="chrome_beta"/>
     <item component="ComponentInfo{com.chrome.beta/org.chromium.android_webview.devui.MonochromeLauncherActivity}" drawable="chrome_beta"/>
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="chrome_beta"/>
     <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity}" drawable="my_files"/>
     <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity}" drawable="my_files"/>
     <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity}" drawable="my_files"/>
@@ -191,6 +193,7 @@
     <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity}" drawable="my_files"/>
     <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity}" drawable="my_files"/>
     <item component="ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity}" drawable="contacts"/>
+    <item component="ComponentInfo{com.hb.dialer.free/com.hb.dialer.ui.ShcStartActivity$Contacts}" drawable="contacts"/>
     <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.archive.ReactivateActivity}" drawable="google"/>
     <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.settingsui.VoiceSearchPreferences}" drawable="google"/>
     <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.settings.deeplink.AliasAssistantSettingsGatewayActivity}" drawable="google"/>
@@ -411,6 +414,7 @@
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilotn.MainActivity}" drawable="copilot"/>
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.shappire.app.main.ShappireMainActivity}" drawable="copilot"/>
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilotn.MainActivityDefault}" drawable="copilot"/>
+    <item component="ComponentInfo{com.microsoft.office.officehubrow/com.microsoft.office.officesuite.OfficeSuiteActivity}" drawable="copilot"/>
     <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="github"/>
     <item component="ComponentInfo{com.github.android/com.google.android.archive.ReactivateActivity}" drawable="github"/>
     <item component="ComponentInfo{com.github.android/com.github.android.main.MainActivity}" drawable="github"/>
@@ -420,6 +424,7 @@
     <item component="ComponentInfo{com.atlassian.android.confluence.core/com.atlassian.android.confluence.core.ui.launcher.LauncherActivity}" drawable="confluence"/>
     <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="waze"/>
     <item component="ComponentInfo{com.waze/com.google.android.archive.ReactivateActivity}" drawable="waze"/>
+    <item component="ComponentInfo{com.waze/com.waze.LaunchIconSantaActivity}" drawable="waze"/>
     <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivity}" drawable="booking_com"/>
     <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivityDefaultIcon}" drawable="booking_com"/>
     <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivityMonochromeIcon}" drawable="booking_com"/>
@@ -532,6 +537,7 @@
     <item component="ComponentInfo{com.tuya.smartlife/com.google.android.archive.ReactivateActivity}" drawable="tuya"/>
     <item component="ComponentInfo{com.tuya.smartlife/com.smart.ThingSplashActivity}" drawable="tuya"/>
     <item component="ComponentInfo{com.tuya.smartlife/com.tuyasmart.sample.TuyaSplashActivity}" drawable="tuya"/>
+    <item component="ComponentInfo{com.tuya.smart/com.smart.ThingSplashActivity}" drawable="tuya"/>
     <item component="ComponentInfo{com.google.android.apps.kids.familylink/com.google.android.apps.kids.familylink.home.HomeActivity}" drawable="family_link"/>
     <item component="ComponentInfo{com.google.android.apps.kids.familylink/com.google.android.apps.kids.familylink.flutter.standalone.HomeActivity}" drawable="family_link"/>
     <item component="ComponentInfo{com.google.android.apps.kids.familylink/com.google.android.apps.kids.familylink.home.HomeActivityV2}" drawable="family_link"/>
@@ -590,6 +596,7 @@
     <item component="ComponentInfo{com.touchtype.swiftkey/com.touchtype.swiftkey.Applanet_2}" drawable="microsoft_swiftkey"/>
     <item component="ComponentInfo{com.touchtype.swiftkey/com.touchtype.LauncherActivityIcon}" drawable="microsoft_swiftkey"/>
     <item component="ComponentInfo{com.huami.watch.hmwatchmanager/com.xiaomi.hm.health.activity.StartUpActivity}" drawable="zepp"/>
+    <item component="ComponentInfo{com.qnap.qfile/com.qnap.qfile.ui.splash.SplashActivity}" drawable="qfile_pro"/>
     <item component="ComponentInfo{com.qnap.qmanager/com.qnap.qmanagerhd.login.Splash}" drawable="qmanager"/>
     <item component="ComponentInfo{com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastListActivity}" drawable="wireless_emergency_alerts"/>
     <item component="ComponentInfo{com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastListLauncherActivity}" drawable="wireless_emergency_alerts"/>
@@ -660,6 +667,8 @@
     <item component="ComponentInfo{com.android.stk/com.android.stk.OppoStkSelection}" drawable="sim_toolkit"/>
     <item component="ComponentInfo{com.samsung.android.ruler/com.android.camera.CameraLauncher}" drawable="ruler"/>
     <item component="ComponentInfo{com.samsung.android.ruler/com.samsung.android.ruler.main.rulerPreviewActivity}" drawable="ruler"/>
+    <item component="ComponentInfo{org.nixgame.ruler/org.nixgame.ruler.ActivityRuler}" drawable="ruler"/>
+    <item component="ComponentInfo{com.splendapps.decibel/com.splendapps.decibel.MainActivity}" drawable="sound_meter"/>
     <item component="ComponentInfo{com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity}" drawable="weather"/>
     <item component="ComponentInfo{com.sec.android.daemonapp/com.sec.android.daemonapp.app.MainActivity}" drawable="weather"/>
     <item component="ComponentInfo{cz.zasilkovna.app/cz.zasilkovna.app.MainActivity}" drawable="packeta"/>
@@ -675,6 +684,7 @@
     <item component="ComponentInfo{cz.seznam.mapy/cz.seznam.mapy.PremiumActivity}" drawable="mapy_com"/>
     <item component="ComponentInfo{cz.seznam.mapy/cz.seznam.mapy.MapActivity}" drawable="mapy_com"/>
     <item component="ComponentInfo{com.voltasit.obdeleven/com.voltasit.obdeleven.presentation.startup.StartupActivity}" drawable="obdeleven"/>
+    <item component="ComponentInfo{com.voltasit.obdeleven.basic/com.voltasit.obdeleven.presentation.startup.StartupActivity}" drawable="obdeleven"/>
     <item component="ComponentInfo{com.daikineurope.online.controller/com.daikineurope.online.controller.MainActivity}" drawable="onecta_daikin"/>
     <item component="ComponentInfo{com.samsung.systemui.notilus/com.samsung.systemui.notilus.NotiCenterPage}" drawable="notistar"/>
     <item component="ComponentInfo{com.samsung.android.keyscafe/com.samsung.android.keyscafe.main.ui.KeysCafeSplashActivity}" drawable="keys_cafe"/>
@@ -700,34 +710,115 @@
     <item component="ComponentInfo{com.dvaosem.app28/com.dvaosem.app28.MainActivity}" drawable="a_28"/>
     <item component="ComponentInfo{com.dvaosem.hub28/com.dvaosem.hub28.MainActivity}" drawable="a_28"/>
     <item component="ComponentInfo{com.dvaosem.main28/com.dvaosem.main28.MainActivity}" drawable="a_28"/>
+    <item component="ComponentInfo{com.sec.android.app.sbrowser.webapk.wc0309cf32f7ec8d3bef30e58245c37da1/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="a_28"/>
     <item component="ComponentInfo{com.dvaosem.dvaosem/com.dvaosem.dvaosem.MainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{com.dvaosem.app/com.dvaosem.app.MainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{com.dvaosem.hub/com.dvaosem.hub.MainActivity}" drawable="dvaosem"/>
+    <item component="ComponentInfo{org.chromium.webapk.a48af2b0438fd4711_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{com.dvaosem.brief28/com.dvaosem.brief28.MainActivity}" drawable="brief28"/>
     <item component="ComponentInfo{com.dvaosem.news28/com.dvaosem.news28.MainActivity}" drawable="brief28"/>
+    <item component="ComponentInfo{org.chromium.webapk.a0d8e39f64654ee6e_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="brief28"/>
     <item component="ComponentInfo{com.dvaosem.bowl28/com.dvaosem.bowl28.MainActivity}" drawable="bowl28"/>
+    <item component="ComponentInfo{com.dvaosem.bowl28/com.dvaosem.bowl28.ui.MainActivity}" drawable="bowl28"/>
     <item component="ComponentInfo{com.dvaosem.foto28/com.dvaosem.foto28.MainActivity}" drawable="foto28"/>
     <item component="ComponentInfo{com.dvaosem.gallery28/com.dvaosem.gallery28.MainActivity}" drawable="gallery28"/>
+    <item component="ComponentInfo{com.dvaosem.gallery28/com.dvaosem.g28shell.MainActivity}" drawable="gallery28"/>
     <item component="ComponentInfo{com.dvaosem.gallery28admin/com.dvaosem.gallery28admin.MainActivity}" drawable="gallery28_admin"/>
     <item component="ComponentInfo{com.dvaosem.gallery28.admin/com.dvaosem.gallery28.admin.MainActivity}" drawable="gallery28_admin"/>
+    <item component="ComponentInfo{com.dvaosem.gallery28admin/com.dvaosem.g28shell.MainActivity}" drawable="gallery28_admin"/>
     <item component="ComponentInfo{com.dvaosem.highlights28/com.dvaosem.highlights28.MainActivity}" drawable="highlights28"/>
     <item component="ComponentInfo{com.dvaosem.hosting28/com.dvaosem.hosting28.MainActivity}" drawable="hosting28"/>
     <item component="ComponentInfo{com.dvaosem.myworkout28/com.dvaosem.myworkout28.MainActivity}" drawable="myworkout28"/>
+    <item component="ComponentInfo{com.dvaosem.myworkout28/com.dvaosem.myworkout28.LauncherActivity}" drawable="myworkout28"/>
     <item component="ComponentInfo{com.dvaosem.notes28/com.dvaosem.notes28.MainActivity}" drawable="n28"/>
     <item component="ComponentInfo{com.dvaosem.n28/com.dvaosem.n28.MainActivity}" drawable="n28"/>
+    <item component="ComponentInfo{com.dvaosem.notes28/com.dvaosem.notes28.ui.MainActivity}" drawable="n28"/>
     <item component="ComponentInfo{com.dvaosem.nfl28/com.dvaosem.nfl28.MainActivity}" drawable="nfl28"/>
+    <item component="ComponentInfo{org.chromium.webapk.ae6b1b02f72fa8878_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="nfl28"/>
     <item component="ComponentInfo{com.dvaosem.nhl28/com.dvaosem.nhl28.MainActivity}" drawable="nhl28"/>
+    <item component="ComponentInfo{com.dvaosem.nhl28/com.dvaosem.nhl28.ui.MainActivity}" drawable="nhl28"/>
     <item component="ComponentInfo{com.dvaosem.scan28/com.dvaosem.scan28.MainActivity}" drawable="scan28"/>
+    <item component="ComponentInfo{com.w2a.u65j/com.webtoapp.ui.MainActivity}" drawable="scan28"/>
     <item component="ComponentInfo{com.dvaosem.smart28/com.dvaosem.smart28.MainActivity}" drawable="smart28"/>
+    <item component="ComponentInfo{com.dvaosem.smart28/com.dvaosem.smart28.ui.MainActivity}" drawable="smart28"/>
     <item component="ComponentInfo{com.dvaosem.stopky28/com.dvaosem.stopky28.MainActivity}" drawable="stopky28"/>
+    <item component="ComponentInfo{org.chromium.webapk.ac5062365744ecb8b_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="stopky28"/>
     <item component="ComponentInfo{com.dvaosem.weather28/com.dvaosem.weather28.MainActivity}" drawable="weather28"/>
+    <item component="ComponentInfo{com.dvaosem.weather28/com.dvaosem.weather28.ui.MainActivity}" drawable="weather28"/>
     <item component="ComponentInfo{com.dvaosem.ytb28/com.dvaosem.ytb28.MainActivity}" drawable="ytb28"/>
     <item component="ComponentInfo{com.dvaosem.ytb28parent/com.dvaosem.ytb28parent.MainActivity}" drawable="ytb28_rodic"/>
     <item component="ComponentInfo{com.dvaosem.ytb28rodic/com.dvaosem.ytb28rodic.MainActivity}" drawable="ytb28_rodic"/>
     <item component="ComponentInfo{com.dvaosem.ytb28.parent/com.dvaosem.ytb28.parent.MainActivity}" drawable="ytb28_rodic"/>
     <item component="ComponentInfo{com.dvaosem.tjvinicne/com.dvaosem.tjvinicne.MainActivity}" drawable="tj_vinicne"/>
+    <item component="ComponentInfo{org.chromium.webapk.a556bb45f8abef4ac_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="tj_vinicne"/>
     <item component="ComponentInfo{com.dvaosem.vinicneadmin/com.dvaosem.vinicneadmin.MainActivity}" drawable="vinicne_admin"/>
     <item component="ComponentInfo{com.dvaosem.tjvinicneadmin/com.dvaosem.tjvinicneadmin.MainActivity}" drawable="vinicne_admin"/>
+    <item component="ComponentInfo{com.sec.android.app.sbrowser.webapk.wf6423f9793048517d86cc2e6d6817b351/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="vinicne_admin"/>
     <item component="ComponentInfo{com.dvaosem.merania/com.dvaosem.merania.MainActivity}" drawable="merania"/>
+    <item component="ComponentInfo{org.chromium.webapk.ab98740659b4796b6_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="merania"/>
     <item component="ComponentInfo{com.dvaosem.dennik/com.dvaosem.dennik.MainActivity}" drawable="dennik"/>
+    <item component="ComponentInfo{bank.sk365.app/bank.sk365.app.MainActivity}" drawable="a_365_bank"/>
+    <item component="ComponentInfo{com.android.stk2/com.android.stk2.StkLauncherActivity}" drawable="a_4ka_sim"/>
+    <item component="ComponentInfo{com.happyneko.stickit/com.happyneko.stickit.MainActivity}" drawable="another_note"/>
+    <item component="ComponentInfo{com.upsk.balanseaapp/com.upsk.balanseaapp.MainActivity}" drawable="balansea"/>
+    <item component="ComponentInfo{sk.azet.bistro/com.jet.singleactivity.ui.MainActivity}" drawable="bistro_sk"/>
+    <item component="ComponentInfo{net.blip.android/net.blip.android.MainActivity}" drawable="blip"/>
+    <item component="ComponentInfo{com.chaltec.blumfeldtrn/com.smart.ThingSplashActivity}" drawable="blumfeldt"/>
+    <item component="ComponentInfo{sk.brejky.mobile/sk.brejky.mobile.MainActivity}" drawable="brejky"/>
+    <item component="ComponentInfo{net.slintes.android.ccc.full/net.slintes.android.ccc.trial.StartCCC}" drawable="calendarcolors"/>
+    <item component="ComponentInfo{jp.co.canon.android.printservice.plugin/jp.co.canon.android.printservice.plugin.WalkThroughActivity}" drawable="canon_print_service"/>
+    <item component="ComponentInfo{com.zaglab.dartsmind/com.zaglab.dartsmind.MainActivity}" drawable="dartsmind"/>
+    <item component="ComponentInfo{website.leifs.delta/website.leifs.delta.activities.MainActivity}" drawable="delta"/>
+    <item component="ComponentInfo{eu.drmax.mobile/eu.drmax.mobile.android.feature.root.ui.RootActivity}" drawable="dr_max"/>
+    <item component="ComponentInfo{xyz.droneweather.app/xyz.droneweather.app.MainActivity}" drawable="drone_weather"/>
+    <item component="ComponentInfo{sk.dronemaps.android/sk.dronemaps.android.ui.main.MainActivity}" drawable="dronemaps_sk"/>
+    <item component="ComponentInfo{com.sharpened.androidfileviewer/com.sharpened.androidfileviewer.ui.activity.StartActivity}" drawable="file_viewer"/>
+    <item component="ComponentInfo{eu.finax.app/eu.finax.app.MainActivity}" drawable="finax"/>
+    <item component="ComponentInfo{org.chromium.webapk.ad312a5639d269d92_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="foto_asistent"/>
+    <item component="ComponentInfo{com.samsung.android.imageenhancer/com.samsung.android.imageenhancer.presentation.activities.MainActivity}" drawable="galaxy_enhance_x"/>
+    <item component="ComponentInfo{com.samsung.android.gallery.assistant.app/com.samsung.android.gallery.assistant.app.activity.launcher.LauncherActivity}" drawable="gallery_assistant"/>
+    <item component="ComponentInfo{sk.slsp.georgego/at.beeone.george.app.splashscreen.SplashScreenVariantDefault}" drawable="george"/>
+    <item component="ComponentInfo{com.haiereurope.hon/com.haiereurope.hon.SplashActivity}" drawable="hon"/>
+    <item component="ComponentInfo{com.dvaosem.hosting28/com.dvaosem.hosting28.VoiceLauncher}" drawable="hosting28_hlas"/>
+    <item component="ComponentInfo{com.dvaosem.icons28/com.dvaosem.icons28.MainActivity}" drawable="icons28"/>
+    <item component="ComponentInfo{com.casperise.urbi.online.bid/com.casperise.urbi.online.MainActivity}" drawable="ids_bk"/>
+    <item component="ComponentInfo{imagetopdf.pdfconverter.jpgtopdf.pdfeditor/imagetopdf.pdfconverter.jpgtopdf.pdfeditor.ui.WelcomeActivity}" drawable="image_to_pdf_converter"/>
+    <item component="ComponentInfo{org.xbmc.kore/org.xbmc.kore.ui.sections.remote.RemoteActivity}" drawable="kore"/>
+    <item component="ComponentInfo{com.exatools.laserlevel/com.examobile.laserlevel.activity.MainActivity}" drawable="laser_level"/>
+    <item component="ComponentInfo{app.revanced.android.gms/org.microg.gms.ui.SettingsActivity}" drawable="microg_settings"/>
+    <item component="ComponentInfo{com.tentomasne.milujemedrony/com.tentomasne.milujemedrony.MainActivity}" drawable="milujemedrony"/>
+    <item component="ComponentInfo{sk.stvorka.moja4ka/sk.stvorka.moja4ka.MainActivity}" drawable="moja_4ka"/>
+    <item component="ComponentInfo{com.dreame.movahome/com.dreame.movahome.ui.activity.SplashActivity}" drawable="movahome"/>
+    <item component="ComponentInfo{com.ghisler.appinstaller/com.ghisler.appinstaller.MainActivity}" drawable="multi_apk_installer"/>
+    <item component="ComponentInfo{com.samsung.android.app.goodcatch/com.samsung.android.app.goodcatch.main.activity.MainActivity}" drawable="nice_catch"/>
+    <item component="ComponentInfo{sk.bluelemons.ntssr/sk.bluelemons.ntssr.MainActivity}" drawable="nts_sr"/>
+    <item component="ComponentInfo{com.samsung.android.sidegesturepad/com.samsung.android.sidegesturepad.settings.SGPSettingsActivity}" drawable="one_hand_operation"/>
+    <item component="ComponentInfo{app.paysy.member.paysy_member_app/app.paysy.member.paysy_member_app.MainActivity}" drawable="paysy_member"/>
+    <item component="ComponentInfo{com.ileadtek.peripage/com.ileadtek.peripage.mvp.ui.activity.wrong.SplashActivity}" drawable="peripage"/>
+    <item component="ComponentInfo{com.qnap.qnapauthenticator/com.qnap.qnapauthenticator.InitialSplash}" drawable="qnap_auth"/>
+    <item component="ComponentInfo{com.samsung.android.app.reminder/com.samsung.android.app.reminder.ui.LaunchMainActivity}" drawable="reminder"/>
+    <item component="ComponentInfo{tech.simha.androidtvremote/tech.simha.androidtvremote.MainActivity}" drawable="remote_atv"/>
+    <item component="ComponentInfo{com.revanced.net.revancedmanager/com.revanced.net.revancedmanager.MainActivity}" drawable="revanced_manager_plus"/>
+    <item component="ComponentInfo{app.revera.dev/app.myspoti.engine.ui.LauncherGreen}" drawable="revera"/>
+    <item component="ComponentInfo{com.samsung.android.app.routineplus/com.samsung.android.app.routineplus.main.RoutinePlusLauncher}" drawable="routines"/>
+    <item component="ComponentInfo{app.rvx.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}" drawable="rvx"/>
+    <item component="ComponentInfo{com.goodwe.sems.plus/com.goodwe.semscn.MainActivity}" drawable="sems"/>
+    <item component="ComponentInfo{com.maxistar.textpad/com.maxistar.textpad.activities.EditorActivity}" drawable="simple_text_editor"/>
+    <item component="ComponentInfo{com.crystalmissions.skradio/com.crystalmissions.skradio.activities.SplashActivity}" drawable="sk_radio"/>
+    <item component="ComponentInfo{nl.streamgroup.skylinksk/app.solocoo.tv.solocoo.login.splash.SplashActivity}" drawable="skylink_sk"/>
+    <item component="ComponentInfo{com.goodwe.solargo/com.goodwe.solargo.WelcomeActivity}" drawable="solargo"/>
+    <item component="ComponentInfo{com.sportisimo.app/one.adastra.sportisimo.MainActivity}" drawable="sportisimo"/>
+    <item component="ComponentInfo{de.superapps.supercards/de.superapps.supercards.MainActivity}" drawable="supercards"/>
+    <item component="ComponentInfo{com.telekom.portal/com.telekom.oneapp.launcher.components.launcher.LauncherActivity}" drawable="telekom"/>
+    <item component="ComponentInfo{com.tenda.router.app/com.tenda.login.splash.FullscreenActivity}" drawable="tenda_wifi"/>
+    <item component="ComponentInfo{com.ghisler.tcplugins.drive/com.android.tcplugins.FileSystem.AboutActivity}" drawable="totalcmd_drive"/>
+    <item component="ComponentInfo{com.ghisler.tcplugins.FTP/com.android.tcplugins.FileSystem.AboutActivity}" drawable="totalcmd_ftp_file_transfers"/>
+    <item component="ComponentInfo{com.ghisler.tcplugins.WebDAV/com.android.tcplugins.FileSystem.AboutActivity}" drawable="totalcmd_webdav_web_folders"/>
+    <item component="ComponentInfo{com.union.healthcare.unionapp/com.union.healthcare.unionapp.MainActivity}" drawable="union"/>
+    <item component="ComponentInfo{com.tony.usbcamera.molink/com.serenegiant.usbcamera.SplashActivity1}" drawable="usb_camera"/>
+    <item component="ComponentInfo{com.dvaosem.notes28/com.dvaosem.notes28.VoiceLauncher}" drawable="voice28"/>
+    <item component="ComponentInfo{com.xtb.xmobile2/com.xtb.xmobile2.ui.root.SingleRootActivityDefault}" drawable="xtb"/>
+    <item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.morphe_custom_5}" drawable="youtube_revanced"/>
+    <item component="ComponentInfo{app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_1}" drawable="yt_music"/>
+    <item component="ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.main.MainActivity}" drawable="yt_studio"/>
 </resources>

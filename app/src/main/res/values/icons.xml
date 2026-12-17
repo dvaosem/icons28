@@ -82,11 +82,13 @@
         <item>link_to_windows</item>
         <item>microsoft_swiftkey</item>
         <item>zepp</item>
+        <item>qfile_pro</item>
         <item>qmanager</item>
         <item>wireless_emergency_alerts</item>
         <item>interpreter</item>
         <item>sim_toolkit</item>
         <item>ruler</item>
+        <item>sound_meter</item>
         <item>weather</item>
         <item>packeta</item>
         <item>edupage</item>
@@ -131,5 +133,69 @@
         <item>vinicne_admin</item>
         <item>merania</item>
         <item>dennik</item>
+        <item>a_365_bank</item>
+        <item>a_4ka_sim</item>
+        <item>another_note</item>
+        <item>balansea</item>
+        <item>bistro_sk</item>
+        <item>blip</item>
+        <item>blumfeldt</item>
+        <item>brejky</item>
+        <item>calendarcolors</item>
+        <item>canon_print_service</item>
+        <item>dartsmind</item>
+        <item>delta</item>
+        <item>dr_max</item>
+        <item>drone_weather</item>
+        <item>dronemaps_sk</item>
+        <item>file_viewer</item>
+        <item>finax</item>
+        <item>foto_asistent</item>
+        <item>galaxy_enhance_x</item>
+        <item>gallery_assistant</item>
+        <item>george</item>
+        <item>hon</item>
+        <item>hosting28_hlas</item>
+        <item>icons28</item>
+        <item>ids_bk</item>
+        <item>image_to_pdf_converter</item>
+        <item>kore</item>
+        <item>laser_level</item>
+        <item>microg_settings</item>
+        <item>milujemedrony</item>
+        <item>moja_4ka</item>
+        <item>movahome</item>
+        <item>multi_apk_installer</item>
+        <item>nice_catch</item>
+        <item>nts_sr</item>
+        <item>one_hand_operation</item>
+        <item>paysy_member</item>
+        <item>peripage</item>
+        <item>qnap_auth</item>
+        <item>reminder</item>
+        <item>remote_atv</item>
+        <item>revanced_manager_plus</item>
+        <item>revera</item>
+        <item>routines</item>
+        <item>rvx</item>
+        <item>sems</item>
+        <item>simple_text_editor</item>
+        <item>sk_radio</item>
+        <item>skylink_sk</item>
+        <item>solargo</item>
+        <item>sportisimo</item>
+        <item>supercards</item>
+        <item>telekom</item>
+        <item>tenda_wifi</item>
+        <item>totalcmd_drive</item>
+        <item>totalcmd_ftp_file_transfers</item>
+        <item>totalcmd_webdav_web_folders</item>
+        <item>union</item>
+        <item>usb_camera</item>
+        <item>voice28</item>
+        <item>xtb</item>
+        <item>youtube_revanced</item>
+        <item>yt_music</item>
+        <item>yt_studio</item>
     </string-array>
 </resources>
