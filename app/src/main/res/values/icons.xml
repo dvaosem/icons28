@@ -87,5 +87,49 @@
         <item>interpreter</item>
         <item>sim_toolkit</item>
         <item>ruler</item>
+        <item>weather</item>
+        <item>packeta</item>
+        <item>edupage</item>
+        <item>decathlon</item>
+        <item>mapy_com</item>
+        <item>obdeleven</item>
+        <item>onecta_daikin</item>
+        <item>notistar</item>
+        <item>keys_cafe</item>
+        <item>edge_touch</item>
+        <item>sound_assistant</item>
+        <item>camera_assistant</item>
+        <item>display_assistant</item>
+        <item>expert_raw</item>
+        <item>aicore</item>
+        <item>android_auto</item>
+        <item>easypark</item>
+        <item>hornbach</item>
+        <item>jbl_partybox</item>
+        <item>pulsar</item>
+        <item>orion_store</item>
+        <item>28</item>
+        <item>dvaosem</item>
+        <item>brief28</item>
+        <item>bowl28</item>
+        <item>foto28</item>
+        <item>gallery28</item>
+        <item>gallery28_admin</item>
+        <item>highlights28</item>
+        <item>hosting28</item>
+        <item>myworkout28</item>
+        <item>n28</item>
+        <item>nfl28</item>
+        <item>nhl28</item>
+        <item>scan28</item>
+        <item>smart28</item>
+        <item>stopky28</item>
+        <item>weather28</item>
+        <item>ytb28</item>
+        <item>ytb28_rodic</item>
+        <item>tj_vinicne</item>
+        <item>vinicne_admin</item>
+        <item>merania</item>
+        <item>dennik</item>
     </string-array>
 </resources>

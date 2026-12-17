@@ -14,4 +14,5 @@ Nova, Lawnchair, Niagara and similar: Settings > Icon pack > icons28.
 ## Layout
 - `app/src/main/res/drawable-nodpi/` icon PNGs (256 px)
 - `app/src/main/res/xml/appfilter.xml` and `app/src/main/assets/appfilter.xml` app component to icon mapping
+- "Share missing apps" button in the app copies the list of installed apps without an icon (label and component)
 - `.github/workflows/build-apk.yml` builds the APK and publishes a release on every push to main

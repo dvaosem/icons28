@@ -1,6 +1,18 @@
 package com.dvaosem.icons28;
 
 import android.app.Activity;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
+import android.content.res.XmlResourceParser;
+import android.widget.Toast;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 import android.content.Intent;
 import android.graphics.Color;
 import android.net.Uri;
@@ -65,6 +77,16 @@ public class MainActivity extends Activity {
         update.setOnClickListener(v -> startActivity(new Intent(Intent.ACTION_VIEW,
                 Uri.parse("https://github.com/dvaosem/icons28/releases/latest"))));
         row.addView(update);
+        Button missing = new Button(this);
+        missing.setText("Share missing apps");
+        missing.setAllCaps(false);
+        missing.setTextColor(FG);
+        missing.setBackgroundColor(PANEL);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.leftMargin = dp(8);
+        missing.setLayoutParams(lp);
+        missing.setOnClickListener(v -> shareMissing());
+        row.addView(missing);
         root.addView(row);
 
         GridView grid = new GridView(this);
@@ -86,6 +108,45 @@ public class MainActivity extends Activity {
         root.addView(foot);
 
         setContentView(root);
+    }
+
+    /** Lists installed launcher apps that this pack has no icon for, as "label | package/activity". */
+    private void shareMissing() {
+        try {
+            Set<String> themed = new HashSet<>();
+            XmlResourceParser xp = getResources().getXml(R.xml.appfilter);
+            while (xp.getEventType() != XmlResourceParser.END_DOCUMENT) {
+                if (xp.getEventType() == XmlResourceParser.START_TAG && "item".equals(xp.getName())) {
+                    String c = xp.getAttributeValue(null, "component");
+                    if (c != null && c.startsWith("ComponentInfo{") && c.endsWith("}")) {
+                        themed.add(c.substring(14, c.length() - 1));
+                    }
+                }
+                xp.next();
+            }
+            Intent q = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER);
+            PackageManager pm = getPackageManager();
+            List<String> lines = new ArrayList<>();
+            int total = 0;
+            for (ResolveInfo ri : pm.queryIntentActivities(q, 0)) {
+                total++;
+                String comp = ri.activityInfo.packageName + "/" + ri.activityInfo.name;
+                if (!themed.contains(comp)) {
+                    lines.add(ri.loadLabel(pm) + " | " + comp);
+                }
+            }
+            Collections.sort(lines, String.CASE_INSENSITIVE_ORDER);
+            StringBuilder sb = new StringBuilder("icons28 missing apps (" + lines.size() + " of " + total + ")\n");
+            for (String l : lines) sb.append(l).append('\n');
+            String text = sb.toString();
+            ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+            cm.setPrimaryClip(ClipData.newPlainText("icons28", text));
+            Toast.makeText(this, lines.size() + " apps copied to clipboard", Toast.LENGTH_LONG).show();
+            Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text);
+            startActivity(Intent.createChooser(send, "Share missing apps"));
+        } catch (Exception e) {
+            Toast.makeText(this, "Failed: " + e, Toast.LENGTH_LONG).show();
+        }
     }
 
     private class Adapter extends BaseAdapter {
