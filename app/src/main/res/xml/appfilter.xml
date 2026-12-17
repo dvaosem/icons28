@@ -697,9 +697,9 @@
     <item component="ComponentInfo{com.orion.store/com.orion.store.MainActivity}" drawable="orion_store"/>
     <item component="ComponentInfo{com.orion.store/com.orion.store.IconMint}" drawable="orion_store"/>
     <item component="ComponentInfo{com.orion.store/com.orion.store.IconMidnight}" drawable="orion_store"/>
-    <item component="ComponentInfo{com.dvaosem.app28/com.dvaosem.app28.MainActivity}" drawable="28"/>
-    <item component="ComponentInfo{com.dvaosem.hub28/com.dvaosem.hub28.MainActivity}" drawable="28"/>
-    <item component="ComponentInfo{com.dvaosem.main28/com.dvaosem.main28.MainActivity}" drawable="28"/>
+    <item component="ComponentInfo{com.dvaosem.app28/com.dvaosem.app28.MainActivity}" drawable="a_28"/>
+    <item component="ComponentInfo{com.dvaosem.hub28/com.dvaosem.hub28.MainActivity}" drawable="a_28"/>
+    <item component="ComponentInfo{com.dvaosem.main28/com.dvaosem.main28.MainActivity}" drawable="a_28"/>
     <item component="ComponentInfo{com.dvaosem.dvaosem/com.dvaosem.dvaosem.MainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{com.dvaosem.app/com.dvaosem.app.MainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{com.dvaosem.hub/com.dvaosem.hub.MainActivity}" drawable="dvaosem"/>
