@@ -38,7 +38,8 @@ jobs:
         run: |
           cp app/build/outputs/apk/dark/debug/app-dark-debug.apk icons28.apk
           cp app/build/outputs/apk/pastel/debug/app-pastel-debug.apk icons28-pastel.apk
-          gh release create "build-${GITHUB_RUN_NUMBER}" icons28.apk icons28-pastel.apk \
+          cp app/build/outputs/apk/color/debug/app-color-debug.apk icons28-color.apk
+          gh release create "build-${GITHUB_RUN_NUMBER}" icons28.apk icons28-pastel.apk icons28-color.apk \
             --title "icons28 build ${GITHUB_RUN_NUMBER}" \
-            --notes "Debug-signed icon packs: icons28.apk (warm grey) and icons28-pastel.apk (pastel, brand-based). Install over the previous build to update." \
+            --notes "Debug-signed icon packs: icons28.apk (warm grey), icons28-pastel.apk (pastel, brand-based) and icons28-color.apk (warm-grey tile, coloured line). Install over the previous build to update." \
             --latest
