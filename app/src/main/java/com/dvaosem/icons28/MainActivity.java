@@ -73,13 +73,13 @@ public class MainActivity extends Activity {
         root.setPadding(dp(16), dp(32), dp(16), dp(8));
 
         TextView title = new TextView(this);
-        title.setText("icons28  \u00b7  build " + currentBuild);
+        title.setText(getString(R.string.app_name) + "  \u00b7  build " + currentBuild);
         title.setTextColor(FG);
         title.setTextSize(24);
         root.addView(title);
 
         TextView info = new TextView(this);
-        info.setText(names.length + " icons. Apply: Good Lock > Theme Park > Icon > Create new > Icon pack > icons28.");
+        info.setText(names.length + " icons. Apply: Good Lock > Theme Park > Icon > Create new > Icon pack > " + getString(R.string.app_name) + ".");
         info.setTextColor(MUTED);
         info.setTextSize(14);
         info.setPadding(0, dp(6), 0, dp(10));
@@ -154,7 +154,7 @@ public class MainActivity extends Activity {
                 JSONArray assets = j.getJSONArray("assets");
                 for (int i = 0; i < assets.length(); i++) {
                     JSONObject a = assets.getJSONObject(i);
-                    if ("icons28.apk".equals(a.getString("name"))) url = a.getString("browser_download_url");
+                    if (getString(R.string.update_asset).equals(a.getString("name"))) url = a.getString("browser_download_url");
                 }
             } catch (Exception e) {
                 error = e.getMessage();

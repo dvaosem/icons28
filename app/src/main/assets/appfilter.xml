@@ -781,6 +781,7 @@
     <item component="ComponentInfo{com.haiereurope.hon/com.haiereurope.hon.SplashActivity}" drawable="hon"/>
     <item component="ComponentInfo{com.dvaosem.hosting28/com.dvaosem.hosting28.VoiceLauncher}" drawable="hosting28_hlas"/>
     <item component="ComponentInfo{com.dvaosem.icons28/com.dvaosem.icons28.MainActivity}" drawable="icons28"/>
+    <item component="ComponentInfo{com.dvaosem.icons28.pastel/com.dvaosem.icons28.MainActivity}" drawable="icons28"/>
     <item component="ComponentInfo{com.casperise.urbi.online.bid/com.casperise.urbi.online.MainActivity}" drawable="ids_bk"/>
     <item component="ComponentInfo{imagetopdf.pdfconverter.jpgtopdf.pdfeditor/imagetopdf.pdfconverter.jpgtopdf.pdfeditor.ui.WelcomeActivity}" drawable="image_to_pdf_converter"/>
     <item component="ComponentInfo{org.xbmc.kore/org.xbmc.kore.ui.sections.remote.RemoteActivity}" drawable="kore"/>

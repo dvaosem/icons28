@@ -36,8 +36,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk icons28.apk
-          gh release create "build-${GITHUB_RUN_NUMBER}" icons28.apk \
+          cp app/build/outputs/apk/dark/debug/app-dark-debug.apk icons28.apk
+          cp app/build/outputs/apk/pastel/debug/app-pastel-debug.apk icons28-pastel.apk
+          gh release create "build-${GITHUB_RUN_NUMBER}" icons28.apk icons28-pastel.apk \
             --title "icons28 build ${GITHUB_RUN_NUMBER}" \
-            --notes "Debug-signed icon pack APK. Install over the previous build to update." \
+            --notes "Debug-signed icon packs: icons28.apk (warm grey) and icons28-pastel.apk (pastel, brand-based). Install over the previous build to update." \
             --latest
