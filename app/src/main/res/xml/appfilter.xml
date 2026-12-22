@@ -715,6 +715,8 @@
     <item component="ComponentInfo{com.dvaosem.app/com.dvaosem.app.MainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{com.dvaosem.hub/com.dvaosem.hub.MainActivity}" drawable="dvaosem"/>
     <item component="ComponentInfo{org.chromium.webapk.a48af2b0438fd4711_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dvaosem"/>
+    <item component="ComponentInfo{org.chromium.webapk.a0d32db90257a67c9_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="dvaosem"/>
+    <item component="ComponentInfo{com.dvaosem.nakupy/com.dvaosem.nakupy.ui.MainActivity}" drawable="nakup28"/>
     <item component="ComponentInfo{com.dvaosem.brief28/com.dvaosem.brief28.MainActivity}" drawable="brief28"/>
     <item component="ComponentInfo{com.dvaosem.news28/com.dvaosem.news28.MainActivity}" drawable="brief28"/>
     <item component="ComponentInfo{org.chromium.webapk.a0d8e39f64654ee6e_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="brief28"/>
